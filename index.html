@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campo Harmônico — Violão Popular</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Campo Harmônico</h1>
+    <p class="subtitle">Entenda a teoria por trás das músicas que você já toca</p>
+  </header>
+
+  <main>
+    <!-- Seletor de tonalidade -->
+    <section class="tonality-selector">
+      <label for="tonic">Escolha a tonalidade:</label>
+      <div class="select-row">
+        <select id="tonic">
+          <option value="A">Lá (A)</option>
+          <option value="Bb">Sib (Bb)</option>
+          <option value="B">Si (B)</option>
+          <option value="C">Dó (C)</option>
+          <option value="Db">Réb (Db)</option>
+          <option value="D">Ré (D)</option>
+          <option value="Eb">Mib (Eb)</option>
+          <option value="E">Mi (E)</option>
+          <option value="F">Fá (F)</option>
+          <option value="F#">Fá# (F#)</option>
+          <option value="G">Sol (G)</option>
+          <option value="Ab">Láb (Ab)</option>
+        </select>
+        <div class="mode-toggle">
+          <button id="btn-major" class="mode-btn active">Maior</button>
+          <button id="btn-minor" class="mode-btn">Menor</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campo harmônico -->
+    <section class="field-section">
+      <div class="field-header">
+        <h2 id="field-title">Campo Harmônico de Dó Maior</h2>
+        <div class="legend">
+          <span class="legend-item"><span class="legend-dot M"></span>Maior</span>
+          <span class="legend-item"><span class="legend-dot m"></span>Menor</span>
+          <span class="legend-item"><span class="legend-dot dim"></span>Diminuto</span>
+        </div>
+      </div>
+      <div class="degrees-grid" id="degrees-grid">
+        <!-- preenchido via JS -->
+      </div>
+    </section>
+
+    <!-- Explicação do grau selecionado -->
+    <section class="degree-info" id="degree-info" hidden>
+      <div class="info-card">
+        <!-- Coluna esquerda -->
+        <div class="info-left">
+          <div class="info-header">
+            <span class="info-degree" id="info-degree"></span>
+            <span class="info-chord" id="info-chord"></span>
+          </div>
+          <p class="info-function" id="info-function"></p>
+          <div class="info-substitutes" id="info-substitutes" hidden>
+            <p class="info-sub-label">Substitutos (mesma função):</p>
+            <div class="info-sub-chips" id="info-sub-chips"></div>
+          </div>
+          <div class="info-extensions" id="info-extensions" hidden>
+            <p class="info-ext-label">Extensões disponíveis:</p>
+            <div class="info-ext-chips" id="info-ext-chips"></div>
+          </div>
+          <p class="info-notes-label">Notas do acorde:</p>
+          <div class="info-notes" id="info-notes"></div>
+          <p class="info-tip" id="info-tip"></p>
+        </div>
+        <!-- Coluna direita -->
+        <div class="info-right">
+          <div class="info-preceding" id="info-preceding">
+            <p class="info-prec-label">Progressões que precedem:</p>
+            <div class="info-prec-list" id="info-prec-list"></div>
+            <p class="info-prec-note">Cada progressão cria uma tensão crescente que resolve neste acorde.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progressões populares -->
+    <section class="progressions-section">
+      <h2>Progressões Populares</h2>
+      <p class="section-intro">Clique em uma progressão para ver os acordes na tonalidade escolhida.</p>
+      <div class="progressions-grid" id="progressions-grid">
+        <!-- preenchido via JS -->
+      </div>
+    </section>
+
+    <!-- Explicação teórica -->
+    <section class="theory-section">
+      <h2>O que é Campo Harmônico?</h2>
+      <div class="theory-cards">
+        <div class="theory-card">
+          <h3>A ideia central</h3>
+          <p>Uma tonalidade tem 7 notas. Quando você empilha intervalos de terça sobre cada nota, obtém 7 acordes. Esses acordes formam o <strong>campo harmônico</strong> — a "família" de acordes que combinam entre si.</p>
+        </div>
+        <div class="theory-card">
+          <h3>Por que importa?</h3>
+          <p>Saber o campo harmônico te permite criar acompanhamentos, improvisar, entender cifras e compor músicas com coerência musical — sem memorizar combinações aleatórias.</p>
+        </div>
+        <div class="theory-card">
+          <h3>Maior vs Menor</h3>
+          <p>O campo maior tem um som mais alegre e brilhante. O campo menor tem um som mais introspectivo. A diferença está nos intervalos da escala usada como base.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito para violonistas que querem entender a música que tocam</p>
+  </footer>
+
+  <script src="theory.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
